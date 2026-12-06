@@ -4,7 +4,7 @@
 **Candidate Name:** Satyanarayana Karthikeya Kuna  
 **Institution & Roll Identifier:** Vellore Institute of Technology | 23BAI1178  
 **GitHub Repository Link:** https://github.com/KarthikeyaKuna/YUBI-High-Precision-Bond-Pricing.git  
-**Target Commit Hash:** [To be recorded on freeze commit]
+**Target Commit Hash:** b185d789bd066c00db11548a01110052743ed7b2
 
 ## 1. Problem Definition
 
