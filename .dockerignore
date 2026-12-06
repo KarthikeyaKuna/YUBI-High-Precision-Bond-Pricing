@@ -1,0 +1,15 @@
+venv/
+.pytest_cache/
+.ruff_cache/
+tmp/
+backend/
+tests/*
+!tests/fixtures
+benchmarks/*
+!benchmarks/benchmark.py
+data/
+*.pyc
+__pycache__/
+.env
+.git/
+
